@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "99294712266",
+    "project_id": "aboutgreen-bff0c",
+    "storage_bucket": "aboutgreen-bff0c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:99294712266:android:7d968431926f337456ff33",
+        "android_client_info": {
+          "package_name": "com.example.a212396_drrimaniza_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA6cC_jPkuANK5KmMpu8aT_sX57446XHWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

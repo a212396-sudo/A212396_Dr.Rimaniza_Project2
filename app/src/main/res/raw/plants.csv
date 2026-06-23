@@ -1,0 +1,26 @@
+id,name,scientificName,plantType,leafType,flowerType,fruitType,habitat,imageUrl,apiName
+1,Angsana,Pterocarpus indicus,Tree,Compound,Yellow,Pod,Urban,angsana,angsana
+2,Golden Shower,Cassia fistula,Tree,Compound,Yellow,Pod,Garden,golden,golden shower
+3,Hibiscus,Hibiscus rosa-sinensis,Shrub,Simple,Red,Capsule,Garden,hibiscus,hibiscus
+4,Mango,Mangifera indica,Tree,Simple,White,Fleshy,Urban,mango,mango
+5,Coconut,Cocos nucifera,Palm,Narrow,White,Fleshy,Coastal,coconut,coconut
+6,Rubber Tree,Hevea brasiliensis,Tree,Compound,White,Capsule,Forest,rubber,rubber tree
+7,Banana,Musa acuminata,Herb,Oval,White,Berry,Garden,banana,banana
+8,Papaya,Carica papaya,Herb,Heart,White,Berry,Urban,papaya,papaya
+9,Rose,Rosa spp.,Shrub,Compound,Pink,Capsule,Garden,rose,rose
+10,Bougainvillea,Bougainvillea spp.,Shrub,Simple,Purple,Capsule,Urban,bougainvillea,bougainvillea
+11,Morning Glory,Ipomoea purpurea,Climber,Heart,Purple,Capsule,Garden,morning_glory,morning glory
+12,Sunflower,Helianthus annuus,Herb,Heart,Yellow,Nut,Garden,sunflower,sunflower
+13,Jasmine,Jasminum sambac,Shrub,Oval,White,Berry,Garden,jasmine,jasmine
+14,Water Lily,Nymphaea spp.,Herb,Oval,Pink,Capsule,Wetland,water_lily,water lily
+15,Mangrove,Rhizophora apiculata,Tree,Oval,White,Capsule,Coastal,mangrove,mangrove
+16,Nipa Palm,Nypa fruticans,Palm,Narrow,None,Nut,Wetland,nipa_palm,nipa palm
+17,Bird Nest Fern,Asplenium nidus,Fern,Simple,None,None,Forest,bird_nest_fern,bird nest fern
+18,Pine,Pinus spp.,Tree,Needle,None,Nut,Forest,pine,pine
+19,Pea Plant,Pisum sativum,Climber,Compound,White,Pod,Garden,pea_plant,pea plant
+20,Yellow Flame,Peltophorum pterocarpum,Tree,Compound,Yellow,Pod,Urban,yellow_flame,yellow flame
+21,Tamarind,Tamarindus indica,Tree,Compound,Red,Pod,Urban,tamarind,tamarind
+22,Durian,Durio zibethinus,Tree,Compound,White,Fleshy,Forest,durian,durian
+23,Rambutan,Nephelium lappaceum,Tree,Compound,White,Fleshy,Garden,rambutan,rambutan
+24,Jackfruit,Artocarpus heterophyllus,Tree,Compound,Green,Fleshy,Urban,jackfruit,jackfruit
+25,Lemongrass,Cymbopogon citratus,Herb,Long,Never Flowers,None,Garden,lemongrass,lemongrass
